@@ -3,3 +3,4 @@
 - [[Korean fonts & IME]]
 - [[Gnome tweak]]
 - [[Dev Environment]]
+- [[Thunderbird setting]]
