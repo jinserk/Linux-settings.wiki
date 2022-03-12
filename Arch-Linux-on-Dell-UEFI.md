@@ -35,3 +35,17 @@ Now update the bootloader
 ```
 # mkinitcpio -P
 ```
+
+# Install GUI
+
+Install packages
+```
+pacman -Syyu wayland gnome gdm networkmanager
+```
+Choose the `pipewire-jack` and `pipeplumber` in the following questions.
+
+Enable network manager and gdm
+```
+systemctl enable NetworkManager.service
+systemctl enable gdm.service
+```
