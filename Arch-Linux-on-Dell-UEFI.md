@@ -80,3 +80,8 @@ Refer to [here](https://wiki.archlinux.org/title/Localization/Korean)
 ```
 yay -Syu kime-bin
 ```
+
+## Install Zsh and OMZ
+```
+yay -Syu oh-my-zsh-git pyenv direnv
+```
