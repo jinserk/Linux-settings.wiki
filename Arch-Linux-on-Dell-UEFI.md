@@ -1,0 +1,37 @@
+# Installation
+
+Basically we can follow the procedure in [here](https://bruhtus.github.io/posts/arch-installation-guide/) except the grub installation.
+
+# Grub install
+
+We assume the mount status:
+```
+/dev/nvmen1p2  ext4  /
+/dev/nvmen1p1  ESP   /boot/efi
+/dev/nvmen1p3  ext4  /home
+```
+
+Remove all UEFI boot entries
+```
+efibootmgr -B -b xxxx
+```
+
+Install grub
+```
+pacman -S grub efibootmgr
+grub-install --target=x86_64-efi --efi-directory=/boot/efi --boot-directory=/boot --bootloader-id=GRUB
+grub-mkconfig -o /boot/grub/grub.cfg
+```
+
+Modify mkinitcpio ([Ref.](https://www.cio.com/article/238662/how-to-install-arch-linux-on-dell-xps-13-2016-in-7-steps.html))
+```
+vim /etc/mkinitcpio.conf
+```
+And add nvme in the MODULES line
+```
+MODULES=(nvme)
+```
+Now update the bootloader
+```
+# mkinitcpio -P
+```
