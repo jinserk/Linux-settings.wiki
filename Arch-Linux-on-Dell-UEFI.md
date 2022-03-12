@@ -49,3 +49,23 @@ Enable network manager and gdm
 systemctl enable NetworkManager.service
 systemctl enable gdm.service
 ```
+
+# Postinstallation
+
+## Install Yay
+```
+sudo pacman -S base-devel git
+cd /opt
+sudo git clone https://aur.archlinux.org/yay.git
+sudo chown -R jinserk:users yay
+cd yay
+makepkg -si
+```
+
+## Install Korean Fonts
+Refer to [here](https://wiki.archlinux.org/title/Localization/Korean)
+
+## Install Korean IME (KIME)
+```
+yay -Syu kime-bin
+```
