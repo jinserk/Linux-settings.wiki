@@ -38,6 +38,7 @@ Now update the bootloader
 
 # Install GUI
 
+## Gnome and GDM
 Install packages
 ```
 pacman -Syyu wayland gnome gdm networkmanager
@@ -48,6 +49,16 @@ Enable network manager and gdm
 ```
 systemctl enable NetworkManager.service
 systemctl enable gdm.service
+```
+
+## Themes
+```
+pacman -Syu materia-gtk-theme papirus-icon-theme
+```
+
+## Gnome tweaks and shell extensions
+```
+pacman -Syu gnome-tweaks gnome-shell-extentions gnome-shell-extension-just-perfection-desktop
 ```
 
 # Postinstallation
