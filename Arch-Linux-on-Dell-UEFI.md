@@ -85,3 +85,15 @@ yay -Syu kime-bin
 ```
 yay -Syu oh-my-zsh-git pyenv direnv
 ```
+
+## Install Google Chrome
+```
+yay -Syu google-chrome libva-intel-driver
+```
+Add default settings to `~/.config/chrome-flags.conf`
+```
+--ignore-gpu-blocklist
+--enable-gpu-rasterization
+--enable-zero-copy
+--enable-features=VaapiVideoDecoder
+```
