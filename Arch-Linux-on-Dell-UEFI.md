@@ -19,7 +19,7 @@ efibootmgr -B -b xxxx
 Install grub
 ```
 pacman -S grub efibootmgr
-grub-install --target=x86_64-efi --efi-directory=/boot/efi --boot-directory=/boot --bootloader-id=GRUB
+grub-install --target=x86_64-efi --efi-directory=/boot/efi --boot-directory=/boot --bootloader-id=GRUB --removable
 grub-mkconfig -o /boot/grub/grub.cfg
 ```
 
