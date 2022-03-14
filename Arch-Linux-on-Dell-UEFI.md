@@ -97,3 +97,33 @@ Add default settings to `~/.config/chrome-flags.conf`
 --enable-zero-copy
 --enable-features=VaapiVideoDecoder
 ```
+install `xdg-desktop-portal` for pipewire support
+```
+yay -Syu xdg-desktop-portal-gnome xdg-desktop-portal-wlr
+```
+Turn on WebRTC wayland support in chrome://flags
+
+Install codecs
+```
+yay -Syu libavif libheif libmpeg2 libvpx xvidcore ffmpeg
+```
+
+## Replace pulseaudio to pipewire-pulse
+```
+yay -Syu pipewire-pulse
+```
+
+## Install Solaar
+In order to support logitech keyboard/mouse
+```
+yay -Syu solaar
+```
+
+## Install HP printer support
+```
+yay -Syu cups cups-pdf hplip hplip-plugin usbutils wget
+```
+Run hplip-plugin to download the proper plugin
+```
+/usr/bin/hp-plugin -i
+```
