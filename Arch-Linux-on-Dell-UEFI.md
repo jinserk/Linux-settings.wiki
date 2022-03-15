@@ -123,6 +123,11 @@ yay -Syu solaar
 ```
 yay -Syu cups cups-pdf hplip hplip-plugin usbutils wget
 ```
+run cups server
+```
+sudp systemctl enable cups
+sudo systemctl start cups
+```
 Run hplip-plugin to download the proper plugin
 ```
 /usr/bin/hp-plugin -i
